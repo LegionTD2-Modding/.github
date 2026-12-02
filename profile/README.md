@@ -13,7 +13,7 @@
 | Start here | |
 |---|---|
 | [Install ProLeak](https://proleak.org/install/) | Windows and Linux *(Proton)* installers |
-| [Documentation](https://proleak.org/) | Features, settings and troubleshooting |
+| [Documentation](https://proleak.org/api/) | Features, settings and troubleshooting |
 | [Your first plugin](https://proleak.org/first-plugin/) | A working plugin in ten minutes |
 | [Issues and Requests](https://github.com/LegionTD2-Modding/ProLeak/issues) | Share bugs and ask for things you want in ProLeak |
 
