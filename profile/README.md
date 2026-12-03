@@ -14,6 +14,7 @@
 |---|---|
 | [Install ProLeak](https://proleak.org/install/) | Windows and Linux *(Proton)* installers |
 | [Documentation](https://proleak.org/api/) | Features, settings and troubleshooting |
+| [Submit plugin](https://github.com/LegionTD2-Modding/ProLeakApprovedPlugins/issues/new/choose) | Submit a plugin for approval |
 | [Your first plugin](https://proleak.org/first-plugin/) | A working plugin in ten minutes |
 | [Issues and Requests](https://github.com/LegionTD2-Modding/ProLeak/issues) | Share bugs and ask for things you want in ProLeak |
 
