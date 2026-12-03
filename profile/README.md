@@ -16,6 +16,7 @@
 | [Documentation](https://proleak.org/api/) | Features, settings and troubleshooting |
 | [Submit plugin](https://github.com/LegionTD2-Modding/ProLeakApprovedPlugins/issues/new/choose) | Submit a plugin for approval |
 | [Your first plugin](https://proleak.org/first-plugin/) | A working plugin in ten minutes |
+| [ProLeak package](https://pypi.org/project/proleak/) | The ProLeak Python package on PyPI |
 | [Issues and Requests](https://github.com/LegionTD2-Modding/ProLeak/issues) | Share bugs and ask for things you want in ProLeak |
 
 The project is maintained by [kidev](https://github.com/Kidev) and followed by the developers of Legion TD 2.
