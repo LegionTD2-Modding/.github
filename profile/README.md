@@ -1,4 +1,4 @@
-![ProLeak](proleak-logo.svg)
+[![ProLeak](proleak-logo.svg)](https://proleak.org)
 
 ### Welcome to Nova
 
