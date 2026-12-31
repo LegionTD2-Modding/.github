@@ -1,6 +1,7 @@
 {
   "schema": 1,
   "donors": [
-    { "name": "Kidev", "animation": "buttonPE.webm" }
+    { "name": "Kidev", "animation": "buttonPE.webm" },
+    { "name": "test", "animation": "buttonPE.webm" }
   ]
 }
